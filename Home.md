@@ -4,6 +4,8 @@ http://fastcompression.blogspot.fr/2013/12/finite-state-entropy-new-breed-of.htm
 
 http://fastcompression.blogspot.fr/2014/01/fse-decoding-how-it-works.html
 
+http://fastcompression.blogspot.fr/2014/01/huffman-comparison-with-fse.html
+
 
 ## Other versions :
 
