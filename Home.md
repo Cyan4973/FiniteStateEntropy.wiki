@@ -1,10 +1,10 @@
-# Blog entries :
+## Blog entries :
 
 http://fastcompression.blogspot.fr/2013/12/finite-state-entropy-new-breed-of.html
 
 http://fastcompression.blogspot.fr/2014/01/fse-decoding-how-it-works.html
 
 
-# Other versions :
+## Other versions :
 
 **Python** wrapper, by Andrew Baldwin : https://bitbucket.org/baldand/pyfse
