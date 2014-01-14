@@ -8,3 +8,8 @@ http://fastcompression.blogspot.fr/2014/01/fse-decoding-how-it-works.html
 ## Other versions :
 
 **Python** wrapper, by Andrew Baldwin : https://bitbucket.org/baldand/pyfse
+
+
+## User programs :
+
+Zhuff : http://fastcompression.blogspot.fr/p/zhuff.html
