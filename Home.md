@@ -12,6 +12,10 @@ http://fastcompression.blogspot.fr/2014/01/huffman-comparison-with-fse.html
 **Python** wrapper, by Andrew Baldwin : https://bitbucket.org/baldand/pyfse
 
 
+## Benchmark :
+
+Open Source Benchmark of Entropy coders, by inikep : http://encode.ru/threads/1920-In-memory-open-source-benchmark-of-entropy-coders
+
 ## User programs :
 
 Zhuff : http://fastcompression.blogspot.fr/p/zhuff.html
