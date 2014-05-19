@@ -6,6 +6,16 @@ http://fastcompression.blogspot.fr/2014/01/fse-decoding-how-it-works.html
 
 http://fastcompression.blogspot.fr/2014/01/huffman-comparison-with-fse.html
 
+http://fastcompression.blogspot.fr/2014/02/fse-defining-optimal-subranges.html
+
+http://fastcompression.blogspot.fr/2014/02/fse-distributing-symbol-values.html
+
+http://fastcompression.blogspot.fr/2014/02/fse-decoding-wrap-up.html
+
+http://fastcompression.blogspot.fr/2014/02/fse-encoding-how-it-works.html
+
+http://fastcompression.blogspot.fr/2014/02/fse-encoding-part-2.html
+
 
 ## Other versions :
 
