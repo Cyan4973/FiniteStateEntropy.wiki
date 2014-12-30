@@ -18,6 +18,8 @@ http://fastcompression.blogspot.fr/2014/02/fse-encoding-how-it-works.html
 
 http://fastcompression.blogspot.fr/2014/02/fse-encoding-part-2.html
 
+http://fastcompression.blogspot.fr/2014/02/fse-tricks-memory-efficient-subrange.html
+
 
 ## Other versions :
 
