@@ -1,4 +1,4 @@
-## FSE : explaining how it works :
+## FSE : explaining how it works
 
 in multiple chapters : 
 
