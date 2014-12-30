@@ -1,4 +1,6 @@
-## Blog entries :
+## FSE : explaining how it works :
+
+in multiple chapters : 
 
 http://fastcompression.blogspot.fr/2013/12/finite-state-entropy-new-breed-of.html
 
