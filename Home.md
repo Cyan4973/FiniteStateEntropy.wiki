@@ -1,6 +1,6 @@
 ## FSE : explaining how it works
 
-in multiple chapters : 
+Actually, explaining the algorithm requires a few paragraphs, which are therefore separated into several parts below :
 
 http://fastcompression.blogspot.fr/2013/12/finite-state-entropy-new-breed-of.html
 
