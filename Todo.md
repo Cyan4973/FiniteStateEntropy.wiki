@@ -1,5 +1,6 @@
 ### Huff0
-- Optimize Jump table
+- Optimize Jump table ?
+  + creates variable size header, which is more complex to manage.
 
 #### Huff0 Research :
 - Huff0 into its own file ? (`huff0.c`, `huff0.h`)
