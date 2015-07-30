@@ -1,5 +1,4 @@
 ### Huff0
-- reorder header symbols for better header compression
 - Optimize Jump table
 
 #### Huff0 Research :
