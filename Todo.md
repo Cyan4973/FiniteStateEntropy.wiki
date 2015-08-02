@@ -1,11 +1,12 @@
 ### Huff0
 - Optimize Jump table ?
   + creates variable size header => place at the end
+- Investigate delta coding for headers
 
 #### Huff0 Research :
 - Huff0 into its own file ? (`huff0.c`, `huff0.h`)
-- Investigate delta coding for headers
 - Stream interleave to avoid jumptable ?
+  + Seem to require branching
 - forward direction ?
 
 ### FSE
