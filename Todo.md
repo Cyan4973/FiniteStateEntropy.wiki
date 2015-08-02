@@ -10,9 +10,9 @@
 - forward direction ?
 
 ### FSE
-- Compression could be attempted even if dstSize < maxBound, with additional bound checks
 
 #### FSE Research :
+- See if _fast_ decoder property can be kept internal (removed from API)
 - Optimize headers
 - Store symbol value into initial state value 
   + if no negative impact on speed
