@@ -1,6 +1,6 @@
 ### Huff0
 - Optimize Jump table ?
-  + creates variable size header => place at the end => impact on speed
+  + variable size jTable => place at the end => impact on speed
 - Investigate delta coding for headers
 
 #### Huff0 Research :
