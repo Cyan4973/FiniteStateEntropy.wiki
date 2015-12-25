@@ -20,3 +20,5 @@ make source code compatible with strict aliasing
 - Store symbol value into initial state value 
   + if no negative impact on speed
   + but then, to detect end : Req nb of symbols to regenerate
+- count for small srcSize
+- table reuse : differentiate table size vs used table size
