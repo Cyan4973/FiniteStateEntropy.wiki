@@ -8,7 +8,7 @@ make source code compatible with strict aliasing
 - Investigate delta coding for headers
 
 ##### Huff0 Research :
-- Huff0 into its own file ? (`huff0.c`, `huff0.h`)
+- Dedicated HUF_count(), which just redirects to FSE_count(), for the sake of more consistent API ?
 - Stream interleave to avoid jumptable ?
   + Seem to require branching
 - forward direction ?
