@@ -1,7 +1,7 @@
 #### General
 
-Provide shannon limit in benchmark samples
-Consider adding a _famous_ arithmetic coder, for comparison
+- Consider adding a _famous_ arithmetic coder, for comparison
+- Provide shannon limit in benchmark samples
 
 #### Huff0
 - Optimize Jump table ?
