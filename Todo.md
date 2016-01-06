@@ -1,6 +1,7 @@
 #### General
 
-make source code compatible with strict aliasing
+Provide shannon limit in benchmark samples
+Consider adding a _famous_ arithmetic coder, for comparison
 
 #### Huff0
 - Optimize Jump table ?
@@ -17,6 +18,7 @@ make source code compatible with strict aliasing
 
 ##### FSE Research :
 - Optimize headers
+- improve performance at -O2 settings
 - Store symbol value into initial state value 
   + if no negative impact on speed
   + but then, to detect end : Req nb of symbols to regenerate
