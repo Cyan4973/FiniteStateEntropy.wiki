@@ -10,13 +10,16 @@
 
 ##### Huff0 Research :
 - Dedicated HUF_count(), which just redirects to FSE_count(), for the sake of more consistent API ?
+- 4-streams / 1-stream comparison vs SrcSize
+- forward direction ?
+- dedicated bistream (for speed ?)
 - Stream interleave to avoid jumptable ?
   + Seem to require branching
-- forward direction ?
 
 #### FSE
 
 ##### FSE Research :
+- FSE_count() : test at various sizes
 - Optimize headers
 - improve performance at -O2 settings
 - Store symbol value into initial state value 
