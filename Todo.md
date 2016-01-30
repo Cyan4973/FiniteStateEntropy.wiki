@@ -17,6 +17,7 @@
 - Stream interleave to avoid jumptable ?
   + Seem to require branching
 - Huff0 table construction : reuse previous segments ?
+  + more difficult for multi-symbols
 
 #### FSE
 
