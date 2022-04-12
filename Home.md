@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ## FSE : explaining how it works
 
 Actually, explaining the algorithm requires a few paragraphs, which are therefore separated into several parts below :
